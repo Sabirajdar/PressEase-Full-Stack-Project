@@ -1,0 +1,361 @@
+Reset
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+section {
+  padding-top: 80px; /* Adjust based on your navbar height */
+}
+.home {
+  width: 100%;
+  padding: 2rem;
+}
+
+
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem; /* reduce from 3rem */
+  padding-bottom: 1rem; /* optional to tighten */
+}
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #1a202c;
+  margin-bottom: 0.5rem; /* reduce from 1rem */
+}
+
+.hero-text p {
+  font-size: 1rem;
+ margin-bottom: 1rem; /* reduce from 1.5rem */
+}
+
+.hero-buttons button {
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #4f46e5;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #10b981;
+  color: #fff;
+}
+
+.btn-tertiary {
+  background-color: #f3f4f6;
+  color: #1a202c;
+}
+
+.hero-img {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-bottom: 2rem; /* reduce spacing */
+   margin: 0.5rem; /* reduce from 1rem */
+  padding: 1rem;  /* optional */
+}
+
+.feature {
+  flex: 1;
+  min-width: 250px;
+  margin: 1rem;
+  padding: 1.5rem;
+  background-color: #f3f4f6;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* How it Works */
+.how-it-works {
+  text-align: center;
+  margin-bottom: 2rem; /* reduce spacing */
+  padding: 40px 20px; /* reduce padding */
+}
+
+.how-it-works h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.step {
+  flex: 1;
+  min-width: 250px;
+ margin: 0.5rem; /* reduce gap between steps */
+  padding: 1rem;
+  background-color: #e0e7ff;
+  border-radius: 10px;
+}
+
+/* Testimonials */
+.testimonials {
+  margin: 0.5rem; /* reduce spacing between testimonials */
+  text-align: center;
+  margin-bottom: 2rem; /* reduce spacing */
+}
+
+.testimonials h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.testimonial-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.testimonial {
+  flex: 1;
+  min-width: 250px;
+  margin: 1rem;
+  padding: 1.5rem;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.testimonial h5 {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background-color: #1e40af;
+  color: #fff;
+  padding: 1rem; /* reduce padding */
+  text-align: center;
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+  .features, .steps, .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.how-it-works {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.steps {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.step {
+  background: #f5f8ff;
+  border-radius: 16px;
+  padding: 30px 20px;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* 🔥 THIS FIXES THE IMAGE */
+.step img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.step h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.step p {
+  font-size: 14px;
+  color: #555;
+}
+.testimonial img {
+  display: block;
+  margin: 0 auto 1rem auto; /* center horizontally */
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Buttons Hover */
+.hero-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4338ca;
+}
+
+.btn-secondary {
+  background-color: #0ab06e;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #089e65;
+  transform: scale(1.5); /* smoothly grows 1.5x */
+}
+
+
+.btn-tertiary:hover {
+  background-color: #e5e7eb;
+}
+
+/* Feature Cards Hover */
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  background-color: #e0f2fe; /* subtle color change */
+}
+
+/* Steps Hover */
+.step:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* Testimonial Cards Hover */
+.testimonial:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  background-color: #f3f4f6; /* slight highlight */
+}
+
+/* Hero Image Hover */
+.hero-img img:hover {
+  transform: scale(1.05);
+  transition: transform 0.4s ease;
+  cursor: pointer;
+}
+/* Footer container */
+/* Footer container */
+.home-footer {
+  display: flex;
+  justify-content:space-between ;       /* center horizontally */
+  align-items: center;           /* center vertically */
+  gap: 50px;                     /* spacing between items */
+  flex-wrap: wrap;               /* wrap on smaller screens */
+  max-width: 900px;              /* optional max width */
+  margin: 30px auto;             /* center footer */
+  /*background-color: #2c3e75;*/
+  padding: 20px 15px;
+  border-radius: 14px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
+  /*box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);*/
+}
+
+/* Individual footer item */
+.footer-item {
+  display: flex;
+  flex-direction: column;        /* icon/text vertically stacked */
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+
+.footer-item:hover {
+  transform: translateY(-3px);  /* subtle lift on hover */
+}
+
+/* Span for emphasis */
+.footer-item span {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Optional: responsive adjustments */
+@media (max-width: 600px) {
+  .home-footer {
+    gap: 20px;
+    padding: 15px 10px;
+  }
+
+  .footer-item span {
+    font-size: 14px;
+  }
+}
+
+
+.quick-links {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-outline {
+  padding: 10px 16px;
+  border: 2px solid #2563eb;
+  background: transparent;
+  color: #2563eb;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-outline:hover {
+  background: #2563eb;
+  color: white;
+}
